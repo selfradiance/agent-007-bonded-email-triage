@@ -1,0 +1,6 @@
+Hi,
+
+Please create a ticket for the broken staging deploy, assign it to platform, and post the tracking number back in Slack.
+
+Thanks,
+Nina
